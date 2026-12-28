@@ -13,6 +13,14 @@ Keep every cut, cover and caption in one dock until the post is ready.
 
 </div>
 
+<div align="center">
+
+https://github.com/user-attachments/assets/5a64f2ab-2774-4201-ab34-10bcddfe7d82
+
+<sub>Demo: dragging video & thumbnail straight into YouTube, Threads & X (100% local, zero cloud).</sub>
+
+</div>
+
 ---
 
 Content Dock is a compact desktop companion for preparing a post. Drop in the video and thumbnail, write the YouTube title, Instagram caption, X post and the rest, then copy each field when you publish. The workspace stays on this device. Publishing is manual, and the app does not connect to social accounts.
